@@ -1,7 +1,7 @@
 - **[Fridge Flight Tracker](https://blog.colinwaddell.com/flight-tracker/)**<br>
 By Colin Waddell, a Glasgow based programmer, website designer and electronics specialist
 
-- **[Article - Design and implementation project of an aircraft mobile node module for the SeamSAT-LEO constellation simulator](https://upcommons.upc.edu/bitstream/handle/2117/394691/TFG.pdf?sequence=2&isAllowed=y)**<br>
+- **[Design and implementation project of an aircraft mobile node module for the SeamSAT-LEO constellation simulator](https://upcommons.upc.edu/bitstream/handle/2117/394691/TFG.pdf?sequence=2&isAllowed=y)**<br>
 By David Anton Dobarro, graduate in Aerospace Technologies Engineering from Universitat Politècnica de Catalunya<br>
 
 - **[Flight Tracker with Weather](https://magpi.raspberrypi.com/articles/flight-tracker-with-weather)**<br>
