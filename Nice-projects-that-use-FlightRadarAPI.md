@@ -8,4 +8,7 @@ By David Anton Dobarro, graduate in Aerospace Technologies Engineering from Univ
 By Adam Paulson, a Reddit user going by the name C0wsaysmoo
 
 - **[Airline Status Tracker for top 10 Airport Departures in North America](https://people.ischool.berkeley.edu/~frank.song/flight.html)**<br>
-By Adeleke Coker, Frank Song, Greg Chi, from UC Berkeley School of Information
+By Adeleke Coker, Frank Song, Greg Chi, from University of California (UC), Berkeley, School of Information
+
+- **[Automatic Calibration in Crowd-sourced Network of Spectrum Sensors](https://dl.acm.org/doi/10.1145/3626111.3628187)**<br>
+By Ali Abedi, Joshua Sanz, Anant Sahai, from University of California (UC), Berkeley
